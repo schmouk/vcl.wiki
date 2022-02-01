@@ -1,0 +1,1 @@
+The c++ library **vcl** is delivered under the MIT Licence - copyright (c) 2022 Philippe Schmouker.
